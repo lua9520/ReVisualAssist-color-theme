@@ -6,4 +6,6 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
-- Initial release
+- Target VS Code 1.149 and later with Modern UI enabled.
+- Use Modern UI colors for the editor tabs, activity bar, side bar, panel and window background.
+- Correct the semantic token name for enum members.

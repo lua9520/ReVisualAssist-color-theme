@@ -1,11 +1,11 @@
 {
     "name": "revisualassist",
     "displayName": "Re-Visual-Assit",
-    "description": "This is a color theme for C++.",
+    "description": "A dark C++ theme for the Modern UI in Visual Studio Code.",
     "version": "0.0.5",
     "publisher": "PainE",
     "engines": {
-        "vscode": "^1.68.0"
+        "vscode": "^1.149.0"
     },
     "categories": [
         "Themes"
