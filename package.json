@@ -3,7 +3,7 @@
     "displayName": "Visual Amber",
     "icon": "icon.png",
     "description": "A dark theme for VS Code Modern UI with gold types and orange methods for C++, C#, CMake and Slang.",
-    "version": "0.0.7",
+    "version": "0.1.0",
     "publisher": "PainE",
     "engines": {
         "vscode": "^1.149.0"
