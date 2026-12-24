@@ -2,9 +2,11 @@ name: Publish VS Code Extension
 
 on:
   push:
-    tags:
-      - 'v*.*.*'
-
+    branches:
+      - main
+    paths:
+      - 'package.json'
+      
 jobs:
   publish:
     name: Publish to Visual Studio Marketplace
