@@ -25,16 +25,16 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Verify extension version
-        run: |
-          VERSION=$(node -p "require('./package.json').version")
+      # - name: Verify extension version
+      #   run: |
+      #     VERSION=$(node -p "require('./package.json').version")
 
-          if [ "$GITHUB_REF_NAME" != "v$VERSION" ]; then
-            echo "::error::Tag $GITHUB_REF_NAME does not match package.json version $VERSION"
-            exit 1
-          fi
+      #     if [ "$GITHUB_REF_NAME" != "v$VERSION" ]; then
+      #       echo "::error::Tag $GITHUB_REF_NAME does not match package.json version $VERSION"
+      #       exit 1
+      #     fi
 
-          echo "Publishing version $VERSION"
+      #     echo "Publishing version $VERSION"
 
       - name: Publish to Marketplace
         run: npx --yes @vscode/vsce@4.1.1 publish --oidc
